@@ -1,6 +1,6 @@
 const text1 = "Happy Birthday to You!";
-const text2 = "جهزت لك مفاجأة بسيطة،<br>ودك تشوفها؟";
-const textNo = "تكفى لا تردني 🥺";
+const text2 =  "I have a surprise for you,<br>wanna see?";
+const textNo = "Perrty please ";
 
 function typeWriter(element, htmlContent, speed, callback) {
     element.innerHTML = '';
@@ -64,15 +64,15 @@ function goToPage(pageId) {
     }
 }
 
-// توليد النجوم
+// توليد نجوم ناعمة
 const starsContainer = document.getElementById('stars-container');
-for(let i = 0; i < 30; i++) {
+for(let i = 0; i < 28; i++) {
     const star = document.createElement('div');
     star.classList.add('star');
-    star.innerText = '★';
+    star.innerText = '✦';
     star.style.left = Math.random() * 100 + 'vw';
     star.style.top = Math.random() * 100 + 'vh';
-    star.style.fontSize = (Math.random() * 14 + 8) + 'px';
+    star.style.fontSize = (Math.random() * 12 + 8) + 'px';
     star.style.animationDelay = (Math.random() * 3) + 's';
     starsContainer.appendChild(star);
 }

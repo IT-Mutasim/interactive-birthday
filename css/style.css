@@ -9,228 +9,254 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%); 
+    /* ألوان دافئة، هادئة، ومريحة للعين */
+    background: linear-gradient(145deg, #f7f3ee 0%, #ece4db 100%); 
     font-family: 'Tajawal', sans-serif;
     overflow-x: hidden;
     text-align: center;
     user-select: none;
     position: relative;
-    color: #f8fafc;
+    color: #4a3b32;
 }
 
-/* حاوية الصفحات */
+/* حاوية البطاقات */
 .page-card {
     display: none; 
     flex-direction: column;
     align-items: center;
     justify-content: center;
     width: 90%; 
-    max-width: 500px; 
+    max-width: 480px; 
     gap: 20px; 
     z-index: 10;
 }
 
 .page-card.active {
     display: flex;
-    animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation: fadeInUp 0.5s ease-out forwards;
 }
 
 @keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(25px); }
+    from { opacity: 0; transform: translateY(18px); }
     to { opacity: 1; transform: translateY(0); }
 }
 
-/* نصوص العناوين */
+/* العناوين الإنجليزية */
 .title-eng {
-    color: #fbbf24;
+    color: #4a3b32;
     font-family: 'Fredoka One', cursive;
-    font-size: clamp(2em, 6vw, 2.6em);
-    letter-spacing: 1px;
-    text-shadow: 0 4px 15px rgba(251, 191, 36, 0.3);
+    font-size: clamp(2em, 6vw, 2.5em);
+    letter-spacing: 0.5px;
 }
 
 #page-cake {
-    gap: 12px; 
+    gap: 10px; 
 }
 
 .cake-greeting {
-    color: #fbbf24;
+    color: #4a3b32;
     font-family: 'Fredoka One', cursive;
-    font-size: clamp(2.2em, 7vw, 2.8em); 
+    font-size: clamp(2.2em, 7vw, 2.7em); 
     margin-bottom: -5px; 
-    text-shadow: 0 4px 20px rgba(251, 191, 36, 0.4);
 }
 
 #page-cake .date-text {
-    color: #38bdf8; 
-    font-size: 1.3em; 
+    color: #9c7365; 
+    font-size: 1.25em; 
     margin: 0; 
     font-family: 'Fredoka One', cursive;
-    letter-spacing: 1px;
 }
 
-/* الكعكة */
+/* الكعكة بتنسيق كلاسيكي ناعم */
 .aesthetic-cake {
     position: relative;
-    width: 280px; 
-    height: 220px; 
+    width: 270px; 
+    height: 210px; 
     margin: 20px 0 35px 0; 
 }
+
 .plate {
     position: absolute;
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
-    width: 300px; 
-    height: 35px;
-    background: #334155;
+    width: 290px; 
+    height: 32px;
+    background: #ded5cb;
     border-radius: 50%;
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 10px 20px rgba(74, 59, 50, 0.08);
 }
+
 .cake-base {
     position: absolute;
-    bottom: 15px;
+    bottom: 12px;
     left: 50%;
     transform: translateX(-50%);
-    width: 240px; 
-    height: 130px;
-    background: linear-gradient(180deg, #6366f1 0%, #4338ca 100%);
-    border-radius: 18px;
-    box-shadow: inset -15px 0 25px rgba(0,0,0,0.25);
+    width: 230px; 
+    height: 125px;
+    background-color: #d8b4a6;
+    border-radius: 16px;
+    box-shadow: inset -10px 0 20px rgba(0, 0, 0, 0.05);
 }
+
 .cake-icing {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    height: 50px; 
-    background-color: #f8fafc;
-    border-radius: 18px 18px 0 0;
+    height: 46px; 
+    background-color: #fffdfa;
+    border-radius: 16px 16px 0 0;
 }
+
 .icing-drip {
     position: absolute;
-    top: 40px;
-    width: 25px; 
-    background-color: #f8fafc;
-    border-radius: 0 0 25px 25px;
+    top: 36px;
+    width: 24px; 
+    background-color: #fffdfa;
+    border-radius: 0 0 20px 20px;
 }
+
 .candles-wrapper {
     position: absolute;
-    bottom: 145px; 
+    bottom: 138px; 
     left: 50%;
     transform: translateX(-50%);
-    width: 160px; 
+    width: 155px; 
     display: flex;
     justify-content: space-between;
     z-index: 5;
 }
+
 .candle {
     position: relative;
-    width: 16px; 
-    height: 55px; 
-    background: repeating-linear-gradient(45deg, #ffffff, #ffffff 7px, #ec4899 7px, #ec4899 14px);
-    border-radius: 6px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    width: 14px; 
+    height: 50px; 
+    background: repeating-linear-gradient(45deg, #ffffff, #ffffff 6px, #c79585 6px, #c79585 12px);
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
 }
+
 .flame {
     position: absolute;
-    top: -22px;
+    top: -20px;
     left: 50%;
     transform: translateX(-50%);
-    width: 16px;
-    height: 24px;
-    background-color: #fbbf24;
+    width: 14px;
+    height: 20px;
+    background-color: #f59e0b;
     border-radius: 50% 50% 20% 20%;
-    box-shadow: 0 0 15px #f59e0b, 0 0 30px #fbbf24;
+    box-shadow: 0 0 12px #f59e0b, 0 0 22px rgba(245, 158, 11, 0.5);
     animation: flicker 0.6s infinite alternate;
 }
 
 /* الصور */
 .cute-img {
-    width: 170px; 
+    width: 165px; 
     margin-bottom: 5px;
-    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
     animation: float 4s ease-in-out infinite;
 }
-@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-@keyframes flicker { 0% { transform: translateX(-50%) scale(1); opacity: 0.9; } 100% { transform: translateX(-50%) scale(1.15); opacity: 1; } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes flicker { 0% { transform: translateX(-50%) scale(1); opacity: 0.9; } 100% { transform: translateX(-50%) scale(1.1); opacity: 1; } }
 
-/* الأزرار */
-.btn-container { display: flex; gap: 15px; width: 100%; justify-content: center; margin-top: 10px; }
+/* الأزرار وترتيبها */
+.btn-container { 
+    display: flex; 
+    gap: 14px; 
+    width: 100%; 
+    justify-content: center; 
+    margin-top: 10px; 
+}
+
 .btn {
-    background: linear-gradient(135deg, #6366f1, #4f46e5); 
-    color: #ffffff; 
+    background-color: #4a3b32; 
+    color: #f7f3ee; 
     border: none; 
-    padding: 14px 38px;
-    font-size: 1.15em; 
+    padding: 13px 36px;
+    font-size: 1.1em; 
     font-family: 'Tajawal', sans-serif; 
     font-weight: 700;
     border-radius: 50px; 
     cursor: pointer; 
-    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
-    transition: all 0.3s ease;
-}
-.btn:hover { 
-    background: linear-gradient(135deg, #4f46e5, #4338ca);
-    transform: translateY(-3px) scale(1.02); 
-    box-shadow: 0 15px 30px rgba(99, 102, 241, 0.6); 
-}
-.btn-outline { 
-    background-color: transparent; 
-    color: #94a3b8; 
-    border: 2px solid #475569; 
-    box-shadow: none; 
-}
-.btn-outline:hover { 
-    background-color: rgba(255, 255, 255, 0.05); 
-    color: #f8fafc; 
-    border-color: #94a3b8; 
+    box-shadow: 0 6px 16px rgba(74, 59, 50, 0.15);
+    transition: all 0.25s ease;
 }
 
-/* البطاقة الختامية */
+.btn:hover { 
+    background-color: #362a23;
+    transform: translateY(-2px); 
+    box-shadow: 0 10px 20px rgba(74, 59, 50, 0.22); 
+}
+
+/* زر Yes الداكن والواضح */
+.btn-primary {
+    background-color: #332721;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #1f1713;
+}
+
+/* زر No الفاتح / الأبيض */
+.btn-light { 
+    background-color: #ffffff; 
+    color: #4a3b32; 
+    border: 1px solid #dcd3c9; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); 
+}
+
+.btn-light:hover { 
+    background-color: #f7f4ef; 
+    border-color: #c9beb2; 
+    color: #241c17; 
+}
+
+/* البطاقة الأخيرة الفاخرة والهادئة */
 .final-card-style { 
-    background: rgba(30, 41, 59, 0.75); 
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    background: #ffffff; 
     padding: 35px 25px; 
-    border-radius: 24px; 
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); 
+    border-radius: 20px; 
+    box-shadow: 0 15px 35px rgba(74, 59, 50, 0.08); 
     width: 90%; 
-    max-width: 420px; 
-    border: 1px solid rgba(255, 255, 255, 0.1); 
-    position: relative;
+    max-width: 400px; 
+    border: 1px solid #ede5dc; 
 }
 
 .final-img {
-    width: 95px; 
-    height: 95px;
+    width: 90px; 
+    height: 90px;
     border-radius: 50%;
     object-fit: cover;
     margin-bottom: 15px;
-    border: 3px solid #fbbf24;
-    box-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
+    border: 2px solid #d8b4a6;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
 }
 
 .final-title-ar { 
-    color: #fbbf24; 
+    color: #4a3b32; 
     font-family: 'Tajawal', sans-serif; 
     font-weight: 900; 
-    font-size: 1.8em; 
+    font-size: 1.7em; 
     margin-bottom: 12px;
 }
 
 .final-message { 
-    color: #e2e8f0; 
+    color: #615045; 
     font-size: 1.05em; 
     line-height: 1.85; 
     font-weight: 500; 
-    padding: 0 5px;
+    padding: 0 4px;
 }
 
-/* حركة دخول النص */
+/* حركة نص صفحة الرفض */
 #sub-text-no {
     opacity: 0;
-    transform: scale(0.9);
+    transform: scale(0.92);
+    font-size: 1.05em;
+    color: #9c7365;
+    font-weight: 700;
+    margin: 0;
 }
 
 #sub-text-no.pop-in {
@@ -239,7 +265,7 @@ body {
     transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
-/* النجوم */
+/* نجوم هادئة في الخلفية */
 .stars-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
-.star { position: absolute; color: #fbbf24; opacity: 0.3; animation: twinkle 2s infinite alternate; }
-@keyframes twinkle { from { opacity: 0.1; transform: scale(0.8); } to { opacity: 0.6; transform: scale(1.2); } }
+.star { position: absolute; color: #b89c8d; opacity: 0.3; animation: twinkle 2.5s infinite alternate; }
+@keyframes twinkle { from { opacity: 0.15; transform: scale(0.85); } to { opacity: 0.45; transform: scale(1.1); } }
