@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="stars-bg" id="stars-container"></div>
+
+    <!-- الصفحة الأولى -->
+    <div class="page-card active" id="page-1">
+        <h1 class="title-eng" id="title-1" dir="ltr" style="min-height: 1.2em;"></h1>
+        <img src="assets/images/cat.png" class="cute-img" alt="Celebration Cat">
+        <button class="btn" onclick="goToPage('page-2')">Next</button>
+    </div>
+
+    <!-- الصفحة الثانية -->
+    <div class="page-card" id="page-2">
+        <h2 class="title-eng" id="title-2" dir="ltr" style="font-size: 1.8em; min-height: 2.4em;"></h2>
+        <img src="assets/images/F_cat.png" class="cute-img" alt="Cat Surprise">
+        <div class="btn-container" dir="rtl">
+            <button class="btn" onclick="goToPage('page-cake')">Yes</button>
+            <button class="btn btn-outline" onclick="goToPage('page-no')">No Thanks</button>
+        </div>
+    </div>
+
+    <!-- صفحة الرفض -->
+    <div class="page-card" id="page-no">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%;">
+            <h2 class="title-eng" id="title-no" dir="ltr" style="font-size: 2.2em; margin: 0; min-height: 1.2em;"></h2>
+            <p id="sub-text-no" dir="rtl" style="font-size: 1.1em; color: #38bdf8; font-weight: 700; margin: 0;">عشان خاطري شوفها بس 😂</p>
+        </div>
+        <img src="assets/images/u_cat.png" class="cute-img" alt="Sad Cat">
+        <button class="btn" onclick="goToPage('page-2')">Try Again?</button>
+    </div>
+
+    <!-- صفحة الكعكة -->
+    <div class="page-card" id="page-cake">
+        <div class="cake-greeting" dir="ltr">Happy Birthday!</div>
+        <p class="date-text" dir="ltr">Make a Wish & Blow 🕯️</p>
+
+        <div class="aesthetic-cake">
+            <div class="plate"></div>
+            <div class="cake-base">
+                <div class="cake-icing"></div>
+                <div class="icing-drip" style="left: 10%; height: 40px;"></div>
+                <div class="icing-drip" style="left: 30%; height: 60px;"></div>
+                <div class="icing-drip" style="left: 50%; height: 30px;"></div>
+                <div class="icing-drip" style="left: 70%; height: 70px;"></div>
+                <div class="icing-drip" style="left: 85%; height: 35px;"></div>
+            </div>
+            <div class="candles-wrapper">
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+            </div>
+        </div>
+
+        <button class="btn" onclick="goToPage('page-final')">Open Message 💌</button>
+    </div>
+
+    <!-- البطاقة الختامية -->
+    <div class="page-card final-card-style" id="page-final">
+        <img src="assets/images/party.jpg" alt="Party Icon" class="final-img">
+        <h1 class="final-title-ar">كل عام وأنت بألف خير 🎉</h1>
+        <div class="final-message">
+            عسى هالسنة تكون سنة خير وبركة وراحة بال عليك، وتتحقق فيها كل الأشياء الحلوة اللي ببالك وأكثر!<br><br>
+            سنة جديدة مليانة توفيق، ونجاحات مستمرة يا رب ✨
+        </div>
+    </div>
+
+    <audio id="hbd-song" preload="auto" loop>
+        <source src="assets/audio/hbd.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
